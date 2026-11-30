@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-28T05:07:02Z",
+ "updated": "2026-11-30T05:08:42Z",
  "events": [
+  {
+   "id": "^KS11:2026-11-30",
+   "time": "2026-11-30T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EKS11",
+   "text_en": "The KOSPI rose 4.8 per cent to 5,152 on 30 November 2026.",
+   "text_no": "KOSPI steg 4,8 prosent til 5 152 2026-11-30.",
+   "value": {
+    "symbol": "^KS11",
+    "last": 5151.66,
+    "d1": 4.801,
+    "unit": "%"
+   }
+  },
   {
    "id": "^SOX:2026-11-27",
    "time": "2026-11-28T05:05:00Z",
@@ -321,23 +338,6 @@
     "symbol": "^GSPC",
     "last": 7175.83,
     "d1": -2.018,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^N225:2026-11-20",
-   "time": "2026-11-20T05:05:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EN225",
-   "text_en": "The Nikkei 225 fell 4.9 per cent to 56,557 on 20 November 2026.",
-   "text_no": "Nikkei 225 falt 4,9 prosent til 56 557 2026-11-20.",
-   "value": {
-    "symbol": "^N225",
-    "last": 56556.64,
-    "d1": -4.858,
     "unit": "%"
    }
   }
