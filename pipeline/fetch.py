@@ -795,7 +795,13 @@ def fetch_fedfunds():
         y, m = int(ym[:4]), int(ym[5:7]); m += 1
         return f"{y + (m > 12)}-{(m - 1) % 12 + 1:02d}"
     contracts, meetings = {}, []
-    cur_sym, r_before, asof = contract(today[:7]); contracts[cur_sym] = r_before
+    # rate_before is the current month's contract unless the next meeting falls in the current month: that contract
+    # already averages in the meeting, so the previous month's (a month without a meeting before today) is used instead
+    base_ym = today[:7]
+    if nxt[0].startswith(base_ym):
+        y, m = int(base_ym[:4]), int(base_ym[5:7]) - 1
+        base_ym = f"{y - (m < 1)}-{(m - 1) % 12 + 1:02d}"
+    cur_sym, r_before, asof = contract(base_ym); contracts[cur_sym] = r_before
     effr = r_before
     for d in nxt:
         ym, day = d[:7], int(d[8:10]); n = calendar.monthrange(int(ym[:4]), int(ym[5:7]))[1]
