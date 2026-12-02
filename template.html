@@ -290,6 +290,8 @@ details.src > summary::before { content: "▸ "; } details.src[open] > summary::
       <div class="row"><div class="seg rangeSeg" data-for="sec"><button data-v="d1" class="on">1D</button><button data-v="w1">1W</button><button data-v="m1">1M</button><button data-v="ytd">YTD</button></div></div>
       <div class="plot" id="secPlot"></div></div>
   </div>
+  <div class="card"><h2 data-i="vol_title">Volatility in equity and bond markets <small data-i="vol_s">VIX (left axis) and MOVE (right axis), index, daily, last five years</small></h2>
+    <div class="plot" id="volPlot"></div><p class="muted small" data-i="vol_note"></p></div>
   <div class="card"><h2 data-i="hm_title">Largest US stocks, latest session <small data-i="hm_s">box size = market capitalisation, colour = change on the day</small></h2>
     <div id="hmPlot" style="height:min(620px, 120vw)"></div>
     <p class="note" id="hmNote"></p></div>
@@ -421,6 +423,9 @@ const T = {
   ev_title: ["Upcoming events", "Kommende hendelser"], ev_note: ["Central bank decisions, data releases and political dates kept by the daily agent; times are Oslo time. Importance: high (orange), medium (blue), low.", "Sentralbankmøter, statistikkpubliseringer og politiske datoer, holdt ved like av morgenrutinen; tidene er norsk tid. Viktighet: høy (oransje), middels (blå), lav."],
   eq_title: ["Equity indices", "Aksjeindekser"], ai_title: ["AI and semiconductors", "KI og halvledere"], ai_s: ["the indices and ETFs the market uses as AI proxies", "indeksene og ETF-ene markedet bruker som KI-indikatorer"], set_ai: ["AI and semiconductors", "KI og halvledere"], eq_perf: ["Indexed performance", "Indeksert utvikling"], eq_perf_s: ["start of period = 100, local currency", "periodens start = 100, lokal valuta"], eq_perf_hint: ["start of period = 100, local currency · click a name in the legend to show that series alone, Ctrl+click to add or remove series", "periodens start = 100, lokal valuta · klikk på et navn i tegnforklaringen for å vise serien alene, Ctrl+klikk velger flere"],
   hm_title: ["Largest US stocks, latest session", "De største amerikanske aksjene, siste handelsdag"], hm_s: ["box size = market capitalisation, colour = change on the day", "feltets størrelse = markedsverdi, fargen = dagens kursendring"],
+  vol_title: ["Volatility in equity and bond markets", "Volatilitet i aksje- og rentemarkedet"], vol_s: ["VIX (left axis) and MOVE (right axis), index, daily, last five years", "VIX (venstre akse) og MOVE (høyre akse), indeks, daglige tall, siste fem år"],
+  vol_vix: ["VIX (left axis)", "VIX (venstre akse)"], vol_move: ["MOVE (right axis)", "MOVE (høyre akse)"],
+  vol_note: ["VIX is a measure of expected 30-day volatility in the S&P 500, derived from the implied volatilities of SPX options. MOVE is a measure of expected 30-day volatility in US Treasury yields, derived from the implied volatility in the prices of options on US Treasuries. Sources: CBOE and ICE BofA, through Yahoo Finance.", "VIX er et mål på forventet 30-dagers volatilitet i S&P 500, utledet av implisitte volatiliteter fra SPX-opsjoner. MOVE er et mål på forventet 30-dagers volatilitet i amerikanske statsrenter, utledet fra implisitt volatilitet i opsjonspriser på amerikanske statsobligasjoner. Kilder: CBOE og ICE BofA, hentet fra Yahoo Finance."],
   sec_title: ["US sectors", "Amerikanske sektorer"], sec_s: ["S&P 500 sector ETFs", "S&P 500 sektor-ETF-er"],
   rt_title: ["Government yields, policy rates and credit spreads", "Statsrenter, styringsrenter og kredittpåslag"],
   rt_note: ["Changes in basis points. The two US sections are the same yields from two sources: the live prints move through the session, the official closes come after the close and run one business day behind. The euro-area AAA curve is the ECB's curve of the highest-rated governments; the all-issuer curve covers every euro-area government, and the gap between the two at 10 years is the periphery spread. 5y5y forwards are 2 × 10-year minus 5-year. The financial-conditions index is weekly and lagged, so it is not used in the letters. The percentile column ranks today's absolute move among the past year's daily moves; the last column marks where the last value sits in its 52-week range.", "Endringer i basispunkter. De to USA-delene er samme renter fra to kilder: de løpende noteringene beveger seg gjennom handelsdagen, de offisielle sluttnoteringene kommer etter stengetid og er én virkedag bak. Euroområdets AAA-kurve er ESBs kurve for de høyest ratede statene; kurven for alle utstedere dekker alle statene i euroområdet, og avstanden mellom dem på ti år er periferipåslaget. 5 år om 5 år er 2 × 10-årsrenten minus 5-årsrenten. Indeksen for finansielle forhold er ukentlig og forsinket, og brukes ikke i rapportene. Persentilkolonnen rangerer dagens utslag (i absoluttverdi) blant det siste årets daglige utslag; siste kolonne viser hvor siste verdi ligger i 52-ukersintervallet."],
@@ -1011,10 +1016,21 @@ function drawEquities() {
   $("#aiTable").innerHTML = instrTable(group("ai"));
   const sel = $("#eqSet"); const cur = sel.value || "majors"; sel.innerHTML = Object.keys(SETS).map(k => `<option value="${k}"${k === cur ? " selected" : ""}>${t("set_" + k)}</option>`).join(""); sel.onchange = drawEquities;
   plot("#eqPlot", indexedTraces(SETS[sel.value], RANGE.eq), {yaxis: {title: ""}});
-  drawHeatmap();
+  drawHeatmap(); drawVol();
   const secs = group("sector").filter(v => v[RANGE.sec] != null).sort((a, b) => a[RANGE.sec] - b[RANGE.sec]);
   plot("#secPlot", [{type: "bar", orientation: "h", x: secs.map(v => v[RANGE.sec]), y: secs.map(v => nameOf(v)), marker: {color: secs.map(v => v[RANGE.sec] >= 0 ? cssv("--ok") : cssv("--bad"))}, text: secs.map(v => `${v[RANGE.sec] > 0 ? "+" : ""}${fmt(v[RANGE.sec], 1)} %`), textposition: "outside", cliponaxis: false, hovertemplate: "%{y}: %{x:+.2f}%<extra></extra>"}],
     {margin: {l: 150, r: 60, t: 10, b: 36}, xaxis: {ticksuffix: " %", zeroline: true, zerolinecolor: cssv("--axis"), range: (() => { const xs = secs.map(v => v[RANGE.sec]); const lo = Math.min(0, ...xs), hi = Math.max(0, ...xs), pad = Math.max(0.6, 0.28 * (hi - lo)); return [lo - (lo < 0 ? pad : 0.3), hi + (hi > 0 ? pad : 0.3)]; })()}, showlegend: false, hovermode: "closest"});
+}
+
+// VIX against MOVE over five years: two axes with the same grid (the right axis runs to four times the left)
+function drawVol() {
+  const el = $("#volPlot"); if (!el) return;
+  const V = D.vol || {}, a = V.vix, b = V.move;
+  if (!a || !b || !a.dates || !b.dates) { el.innerHTML = `<p class="empty">–</p>`; return; }
+  const top = Math.max(60, 10 * Math.ceil(Math.max(Math.max(...a.values), Math.max(...b.values) / 4) / 10));
+  const tr = [{x: a.dates, y: a.values, name: t("vol_vix"), type: "scatter", mode: "lines", line: {width: 1.5, color: COLORS()[0]}, hovertemplate: "%{y:.1f}<extra>VIX</extra>"},
+    {x: b.dates, y: b.values, name: t("vol_move"), yaxis: "y2", type: "scatter", mode: "lines", line: {width: 1.5, color: COLORS()[1]}, hovertemplate: "%{y:.1f}<extra>MOVE</extra>"}];
+  plot("#volPlot", tr, {margin: {l: 48, r: 48, t: 10}, yaxis: {range: [0, top], dtick: 10}, yaxis2: {overlaying: "y", side: "right", range: [0, 4 * top], dtick: 40, gridcolor: "rgba(0,0,0,0)", zeroline: false, tickfont: {color: cssv("--muted")}}});
 }
 
 function drawHeatmap() {

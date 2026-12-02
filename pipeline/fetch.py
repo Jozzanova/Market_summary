@@ -200,6 +200,26 @@ def instruments():
         return list(csv.DictReader(f))
 
 
+def fetch_vol(previous):
+    """VIX and MOVE, five years of daily closes, for the volatility figure on the equities tab (Yahoo chart endpoint, one
+    request each; Yahoo gives ^MOVE a wrong name but the numbers are the ICE BofA MOVE index, checked against TradingView's
+    TVC:MOVE on 2 Dec 2026). A series Yahoo refuses is kept from the previous run."""
+    out = {}
+    for key, sym in (("vix", "^VIX"), ("move", "^MOVE")):
+        try:
+            raw = cached(f"yahoo5y_{key}.json", 12, lambda: yahoo_get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range=5y&interval=1d"))
+            res = json.loads(raw)["chart"]["result"][0]
+            pts = {datetime.fromtimestamp(t, tz=timezone.utc).strftime("%Y-%m-%d"): round(float(c), 2) for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]) if c is not None}
+            if len(pts) < 500:
+                raise ValueError(f"only {len(pts)} points")
+            out[key] = {"dates": sorted(pts), "values": [pts[d] for d in sorted(pts)]}
+        except Exception as e:
+            log(f"  vol {sym}: {repr(e)[:120]}; keeping the previous series")
+            if previous.get(key):
+                out[key] = previous[key]
+    return out
+
+
 def fetch_yahoo(previous):
     out, failed = {}, []
     for ins in instruments():
@@ -1371,8 +1391,8 @@ def main():
             keys.insert(keys.index(anchor) + offset, sym)
             yahoo = {k: yahoo[k] for k in keys}
     blocks = {}
-    daily = ("fred", "ecb", "nb", "ssb", "bis", "macro", "fedfunds", "gov", "curves", "eer", "mpr")
-    for name, fn in (("fred", fetch_fred), ("ecb", fetch_ecb), ("nb", fetch_nb), ("ssb", fetch_ssb), ("bis", fetch_bis), ("macro", fetch_macro), ("fedfunds", fetch_fedfunds), ("gov", fetch_gov), ("curves", lambda: fetch_curves(prev.get("curves", {}))), ("eer", fetch_eer), ("mpr", fetch_mpr), ("us_session", fetch_us_session), ("news", fetch_news), ("heatmap", fetch_heatmap)):
+    daily = ("fred", "ecb", "nb", "ssb", "bis", "macro", "fedfunds", "gov", "curves", "eer", "mpr", "vol")
+    for name, fn in (("fred", fetch_fred), ("ecb", fetch_ecb), ("nb", fetch_nb), ("ssb", fetch_ssb), ("bis", fetch_bis), ("macro", fetch_macro), ("fedfunds", fetch_fedfunds), ("gov", fetch_gov), ("curves", lambda: fetch_curves(prev.get("curves", {}))), ("eer", fetch_eer), ("mpr", fetch_mpr), ("vol", lambda: fetch_vol(prev.get("vol", {}))), ("us_session", fetch_us_session), ("news", fetch_news), ("heatmap", fetch_heatmap)):
         if intraday and name in daily:
             blocks[name] = prev.get(name, {})
             continue
