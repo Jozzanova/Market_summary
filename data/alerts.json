@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-01T05:09:44Z",
+ "updated": "2026-12-02T05:09:02Z",
  "events": [
+  {
+   "id": "BZ=F:2026-12-02",
+   "time": "2026-12-02T05:06:00Z",
+   "severity": "medium",
+   "kind": "commodity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "text_en": "Brent crude rose 6.4 per cent to 95.02 on 2 December 2026.",
+   "text_no": "Brent-oljen steg 6,4 prosent til 95,02 2026-12-02.",
+   "value": {
+    "symbol": "BZ=F",
+    "last": 95.02,
+    "d1": 6.405,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^SOX:2026-12-01",
+   "time": "2026-12-02T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ESOX",
+   "text_en": "The SOX semiconductor index rose 4.7 per cent to 9,883 on 1 December 2026 (live print, session not closed).",
+   "text_no": "Halvlederindeksen SOX steg 4,7 prosent til 9 883 2026-12-01 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^SOX",
+    "last": 9883.19,
+    "d1": 4.709,
+    "unit": "%"
+   }
+  },
   {
    "id": "^KS11:2026-11-30",
    "time": "2026-11-30T05:05:00Z",
@@ -305,23 +339,6 @@
     "last": 8408.59,
     "d1": -10.734,
     "unit": "%"
-   }
-  },
-  {
-   "id": "^VIX:2026-11-20",
-   "time": "2026-11-21T05:05:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EVIX",
-   "text_en": "The VIX rose 7.5 points to 35.9 on 20 November 2026 (live print, session not closed).",
-   "text_no": "VIX steg 7,5 poeng til 35,9 2026-11-20 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^VIX",
-    "last": 35.89,
-    "d1": 7.45,
-    "unit": "pt"
    }
   }
  ]
