@@ -932,8 +932,17 @@ def fetch_macro():
                 add("EA", "unemp", ("M",), period, j["value"][str(i)])
     except Exception as e:
         log(f"  eurostat: {repr(e)[:120]}")
-    # national CPI before the harmonised one, monthly before quarterly, seasonally adjusted chain-linked volumes for GDP
-    pref = {"cpi": [("N", "N"), ("HICP", "N")], "core": [("N", "N"), ("HICP", "N")], "unemp": [("M",), ("Q",)],
+    # Euro-area inflation straight from Eurostat (HICP, ECOICOP version 2): the flash estimate is there on the release day,
+    # the OECD copies it days later. Core = excluding energy, food, alcohol and tobacco, as in the OECD series.
+    try:
+        j = json.loads(cached("eurostat_hicp_ea.json", 3, lambda: get("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA&unit=RCH_A&coicop18=TOTAL&coicop18=TOT_X_NRG_FOOD&sinceTimePeriod=2023-01&format=JSON")))
+        T = list(j["dimension"]["time"]["category"]["index"]); C = list(j["dimension"]["coicop18"]["category"]["index"])
+        for k, v in j["value"].items():
+            add("EA", "cpi" if C[int(k) // len(T)] == "TOTAL" else "core", ("EUROSTAT", "N"), T[int(k) % len(T)], v)
+    except Exception as e:
+        log(f"  eurostat hicp: {repr(e)[:120]}")
+    # Eurostat for the euro area, then national CPI before the harmonised one, monthly before quarterly, seasonally adjusted chain-linked volumes for GDP
+    pref = {"cpi": [("EUROSTAT", "N"), ("N", "N"), ("HICP", "N")], "core": [("EUROSTAT", "N"), ("N", "N"), ("HICP", "N")], "unemp": [("M",), ("Q",)],
             "gdp_qoq": [("Y", "LR"), ("Y", "L"), ("Y", "Q")], "gdp_yoy": [("Y", "LR"), ("Y", "L"), ("Y", "Q")], "r3m": [("_Z",), ("N",)], "r10y": [("_Z",), ("N",)]}
     series = {}
     for (area, ind), variants in cand.items():
@@ -943,7 +952,7 @@ def fetch_macro():
         series.setdefault(area, {})[ind] = {"freq": freq, "dates": [p[0] for p in pts], "values": [round(p[1], 3) for p in pts], "last": round(pts[-1][1], 3), "last_date": pts[-1][0],
                                             "prev": round(pts[-2][1], 3) if len(pts) > 1 else None, "variant": "/".join(key)}
     out = {"areas": [{"code": a, "name_en": n[0], "name_no": n[1], "ccy": n[2], "bis": n[3]} for a, n in MACRO_AREAS.items()], "series": series,
-           "sources": {"gdp": "OECD quarterly national accounts", "cpi": "OECD consumer prices", "unemp": "OECD labour force statistics; Eurostat for the euro area",
+           "sources": {"gdp": "OECD quarterly national accounts", "cpi": "OECD consumer prices; Eurostat HICP for the euro area, flash estimate included", "unemp": "OECD labour force statistics; Eurostat for the euro area",
                        "rates": "OECD financial indicators, monthly averages"}}
     log(f"macro: {len(series)} economies, " + ", ".join(f"{k} {sum(1 for a in series.values() if k in a)}" for k in ("gdp_yoy", "cpi", "core", "unemp", "r3m", "r10y")))
     return out
