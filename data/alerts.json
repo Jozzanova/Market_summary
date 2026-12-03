@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-02T05:09:02Z",
+ "updated": "2026-12-03T05:10:38Z",
  "events": [
+  {
+   "id": "^KS11:2026-12-03",
+   "time": "2026-12-03T05:06:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EKS11",
+   "text_en": "The KOSPI rose 3.5 per cent to 5,537 on 3 December 2026.",
+   "text_no": "KOSPI steg 3,5 prosent til 5 537 2026-12-03.",
+   "value": {
+    "symbol": "^KS11",
+    "last": 5537.02,
+    "d1": 3.518,
+    "unit": "%"
+   }
+  },
   {
    "id": "BZ=F:2026-12-02",
    "time": "2026-12-02T05:06:00Z",
@@ -321,23 +338,6 @@
     "symbol": "^IXIC",
     "last": 22617.73,
     "d1": -5.283,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^SOX:2026-11-20",
-   "time": "2026-11-21T05:05:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5ESOX",
-   "text_en": "The SOX semiconductor index fell 10.7 per cent to 8,409 on 20 November 2026 (live print, session not closed).",
-   "text_no": "Halvlederindeksen SOX falt 10,7 prosent til 8 409 2026-11-20 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^SOX",
-    "last": 8408.59,
-    "d1": -10.734,
     "unit": "%"
    }
   }
