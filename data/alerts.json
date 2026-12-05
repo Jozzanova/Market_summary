@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-04T05:09:36Z",
+ "updated": "2026-12-05T05:07:09Z",
  "events": [
+  {
+   "id": "^SOX:2026-12-04",
+   "time": "2026-12-05T05:06:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ESOX",
+   "text_en": "The SOX semiconductor index fell 6.4 per cent to 9,362 on 4 December 2026 (live print, session not closed).",
+   "text_no": "Halvlederindeksen SOX falt 6,4 prosent til 9 362 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^SOX",
+    "last": 9362.48,
+    "d1": -6.397,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^N225:2026-12-04",
+   "time": "2026-12-05T05:06:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EN225",
+   "text_en": "The Nikkei 225 fell 2.7 per cent to 59,945 on 4 December 2026 (live print, session not closed).",
+   "text_no": "Nikkei 225 falt 2,7 prosent til 59 945 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^N225",
+    "last": 59944.73,
+    "d1": -2.703,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^KS11:2026-12-04",
+   "time": "2026-12-05T05:06:00Z",
+   "severity": "high",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EKS11",
+   "text_en": "The KOSPI fell 5.0 per cent to 5,242 on 4 December 2026 (live print, session not closed).",
+   "text_no": "KOSPI falt 5,0 prosent til 5 242 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^KS11",
+    "last": 5241.55,
+    "d1": -5.015,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^VIX:2026-12-04",
+   "time": "2026-12-05T05:06:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EVIX",
+   "text_en": "The VIX rose 3.2 points to 21.7 on 4 December 2026 (live print, session not closed).",
+   "text_no": "VIX steg 3,2 poeng til 21,7 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^VIX",
+    "last": 21.67,
+    "d1": 3.21,
+    "unit": "pt"
+   }
+  },
   {
    "id": "^KS11:2026-12-03",
    "time": "2026-12-03T05:06:00Z",
@@ -270,74 +338,6 @@
     "symbol": "^KS11",
     "last": 5042.93,
     "d1": 7.001,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^VIX:2026-11-23",
-   "time": "2026-11-24T05:06:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EVIX",
-   "text_en": "The VIX fell 9.3 points to 26.6 on 23 November 2026 (live print, session not closed).",
-   "text_no": "VIX falt 9,3 poeng til 26,6 2026-11-23 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^VIX",
-    "last": 26.61,
-    "d1": -9.28,
-    "unit": "pt"
-   }
-  },
-  {
-   "id": "^KS11:2026-11-23",
-   "time": "2026-11-23T05:06:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EKS11",
-   "text_en": "The KOSPI fell 3.2 per cent to 4,713 on 23 November 2026.",
-   "text_no": "KOSPI falt 3,2 prosent til 4 713 2026-11-23.",
-   "value": {
-    "symbol": "^KS11",
-    "last": 4712.97,
-    "d1": -3.224,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^GSPC:2026-11-20",
-   "time": "2026-11-21T05:05:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EGSPC",
-   "text_en": "The S&P 500 fell 3.7 per cent to 6,910 on 20 November 2026 (live print, session not closed).",
-   "text_no": "S&P 500 falt 3,7 prosent til 6 910 2026-11-20 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^GSPC",
-    "last": 6910.39,
-    "d1": -3.699,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^IXIC:2026-11-20",
-   "time": "2026-11-21T05:05:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EIXIC",
-   "text_en": "The Nasdaq Composite fell 5.3 per cent to 22,618 on 20 November 2026 (live print, session not closed).",
-   "text_no": "Nasdaq Composite falt 5,3 prosent til 22 618 2026-11-20 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^IXIC",
-    "last": 22617.73,
-    "d1": -5.283,
     "unit": "%"
    }
   }
