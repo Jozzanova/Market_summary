@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -186,13 +186,13 @@
    "bank": "Reserve Bank of Australia",
    "kind": "decision",
    "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-   "date": "2026-11-03",
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-   "summary_en": "The Monetary Policy Board raised the cash rate target by 25 basis points to 4.85 per cent by a 6–3 majority, with three members voting to hold at 4.60 per cent; the dissenters are not named. Underlying inflation remains elevated and broadly based, and the inflation forecast was revised materially higher on fuel and commodity prices linked to the Middle East conflict, tighter-than-estimated capacity pressures and AI-related cost pressures; inflation is now expected to stay above 3 per cent for the coming year and not to reach the top of the 2–3 per cent range until late 2027. The Board noted that the economy is slowing, housing prices have fallen significantly and unemployment has risen. It flagged an increasing risk that higher inflation expectations become embedded and said it will do what it considers necessary to return inflation sustainably to target.",
-   "summary_no": "Pengepolitisk komité hevet styringsrenten med 25 basispunkter til 4,85 prosent med 6 mot 3 stemmer; tre medlemmer stemte for å holde renten på 4,60 prosent, uten at de navngis. Underliggende inflasjon er fortsatt høy og bredt basert, og inflasjonsanslaget ble oppjustert betydelig som følge av drivstoff- og råvarepriser knyttet til Midtøsten-konflikten, strammere kapasitetsutnyttelse enn antatt og KI-relatert kostnadspress; inflasjonen ventes nå å holde seg over 3 prosent det kommende året og ikke nå toppen av målintervallet 2–3 prosent før sent i 2027. Komiteen pekte på at økonomien bremser, boligprisene har falt betydelig og arbeidsledigheten har steget. Den varslet økende risiko for at høyere inflasjonsforventninger fester seg, og sa den vil gjøre det den anser nødvendig for å bringe inflasjonen varig tilbake til målet.",
+   "date": "2026-12-08",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+   "summary_en": "The Monetary Policy Board left the cash rate target unchanged at 4.85 per cent, unanimously, after five increases this year. Inflation remains high and broadly based, as fuel and commodity costs linked to the Middle East conflict pass into domestic prices and labour cost growth stays above levels consistent with the target; inflation is expected to remain elevated through much of 2027 before returning to the top of the 2–3 per cent range late that year. The Board judges that earlier increases have made financial conditions restrictive and are weighing on activity; unemployment has risen a bit more than expected and the housing market has weakened significantly, while business investment remains strong. It wants restrictive conditions to persist for a time and describes policy as well placed to respond, with risks in both directions.",
+   "summary_no": "Pengepolitisk styre holdt styringsrenten uendret på 4,85 prosent, enstemmig, etter fem hevinger i år. Prisveksten er fortsatt høy og bredt basert, ettersom drivstoff- og råvarekostnader knyttet til konflikten i Midtøsten slår inn i innenlandske priser og lønnskostnadsveksten ligger over det som er forenlig med målet; prisveksten ventes å holde seg høy gjennom mye av 2027 før den når toppen av målintervallet på 2–3 prosent sent det året. Styret vurderer at de tidligere hevingene har gjort de finansielle forholdene stramme og demper aktiviteten; ledigheten har steget noe mer enn ventet og boligmarkedet er klart svekket, mens foretakenes investeringer holder seg oppe. Styret vil at de stramme forholdene skal vare en tid, og beskriver pengepolitikken som godt rustet til å møte utviklingen, med risiko i begge retninger.",
    "quotes": [
-    "At its meeting today, the Board decided to increase the cash rate target by 25 basis points to 4.85 per cent.",
-    "there is an increasing risk that higher inflation expectations will become embedded."
+    "At its meeting today, the Board decided to leave the cash rate target unchanged at 4.85 per cent.",
+    "The unemployment rate has risen a bit more than expected and is projected to rise further."
    ]
   },
   {
