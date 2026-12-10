@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "items": [
   {
    "bank": "Federal Reserve",
    "kind": "decision",
    "title": "Federal Reserve issues FOMC statement",
-   "date": "2026-10-28",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-   "summary_en": "At its 27–28 October meeting the FOMC left the target range for the federal funds rate unchanged at 3.75–4.00 per cent, after the 25 bp increase in September. The statement describes economic activity as expanding at a strong pace, with resilient domestic spending, strong productivity growth and robust capital investment, while job gains have kept pace with the workforce and unemployment has changed little. Inflation remains elevated, and the Committee said the accumulation of more information will help it determine the policy stance appropriate to ensure a timely return of inflation to 2 per cent. The decision was taken by a 10–2 vote, with Lisa D. Cook and Beth M. Hammack dissenting in favour of a further 25 bp increase.",
-   "summary_no": "På møtet 27.–28. oktober holdt FOMC målintervallet for føderalfondsrenten uendret på 3,75–4,00 prosent, etter hevingen på 25 basispunkter i september. Komiteen beskriver den økonomiske aktiviteten som sterk, med robust innenlandsk etterspørsel, høy produktivitetsvekst og solide investeringer, mens sysselsettingen har holdt tritt med arbeidsstyrken og arbeidsledigheten har endret seg lite. Inflasjonen er fortsatt høy, og komiteen uttaler at mer informasjon vil hjelpe den med å fastsette den pengepolitiske innretningen som sikrer at inflasjonen kommer tilbake til 2 prosent i tide. Beslutningen ble tatt med 10 mot 2 stemmer; Lisa D. Cook og Beth M. Hammack stemte for en ytterligere heving på 25 basispunkter.",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "summary_en": "At its 8–9 December meeting the FOMC raised the target range for the federal funds rate by 25 basis points to 4.00–4.25 per cent, its second increase this year, by a 12–0 vote with no dissents. The statement describes activity as expanding at a strong pace, with resilient domestic spending, strong productivity growth and robust capital investment; job gains have kept pace with the workforce and unemployment has changed little. Inflation remains elevated, and the Committee said the increase will help support a timely return of inflation to 2 per cent. The median projection in the accompanying Summary of Economic Projections implies two further increases in 2027.",
+   "summary_no": "På møtet 8.–9. desember hevet FOMC målintervallet for styringsrenten med 25 basispunkter til 4,00–4,25 prosent, den andre hevingen i år, med 12 mot 0 stemmer og ingen dissens. Uttalelsen beskriver en aktivitet som vokser i høyt tempo, med solid innenlandsk etterspørsel, sterk produktivitetsvekst og høye investeringer; sysselsettingsveksten har holdt tritt med arbeidsstyrken og ledigheten er lite endret. Prisveksten er fortsatt høy, og komiteen skriver at hevingen vil bidra til at prisveksten kommer tilbake til 2 prosent i tide. Medianen i de økonomiske anslagene innebærer ytterligere to hevinger i 2027.",
    "quotes": [
-    "Economic activity is expanding at a strong pace.",
-    "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range."
+    "Inflation remains elevated.",
+    "will help support a timely return of inflation to the Committee's 2 percent goal"
    ]
   },
   {
@@ -211,14 +211,14 @@
   {
    "bank": "Bank of Canada",
    "kind": "decision",
-   "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
-   "date": "2026-10-28",
-   "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
-   "summary_en": "The Bank of Canada raised its target for the overnight rate by 25 basis points to 2.5 %, alongside the October Monetary Policy Report. Growth has been stronger than expected, with solid consumption, rebounding investment and firmer exports, though new US tariffs are expected to slow growth in the fourth quarter; unemployment has held near 6½ % and the economy shows some excess supply. CPI inflation has been about 3 % since April and is expected to reach roughly 3½ % by year-end, core measures remain near 2 %, but cost pressures from fuel and imported inputs are building and near-term inflation expectations have risen; inflation is projected to average 3 % in 2027 and return to 2 % by mid-2028. Governing Council raised the rate to reduce the risk that continuing high energy prices spread broadly, said there could be a need to increase further but agreed to proceed carefully, and cited the Middle East conflict, energy prices, AI-sector volatility and Canada–US trade as key risks. No vote is reported.",
-   "summary_no": "Bank of Canada hevet målet for overnattenrenten med 25 basispunkter til 2,5 prosent, samtidig med pengepolitisk rapport for oktober. Veksten har vært sterkere enn ventet, med solid forbruk, oppgang i investeringene og sterkere eksport, men nye amerikanske tollsatser ventes å dempe veksten i fjerde kvartal; ledigheten har ligget rundt 6½ prosent og økonomien har noe ledig kapasitet. KPI-inflasjonen har ligget rundt 3 prosent siden april og ventes å nå om lag 3½ prosent ved årsskiftet, kjerneinflasjonen er nær 2 prosent, men kostnadspresset fra drivstoff og importerte innsatsvarer øker og kortsiktige inflasjonsforventninger har steget; inflasjonen anslås til 3 prosent i gjennomsnitt i 2027 og tilbake til 2 prosent innen midten av 2028. Rådet hevet renten for å redusere risikoen for at vedvarende høye energipriser sprer seg bredt, sa det kan bli behov for ytterligere hevinger, men vil gå forsiktig fram, og pekte på Midtøsten-konflikten, energiprisene, volatilitet i KI-sektoren og handelsforholdet til USA som sentrale risikoer. Ingen avstemning er oppgitt.",
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+   "date": "2026-12-09",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "summary_en": "The Bank of Canada raised its target for the overnight rate by 25 basis points to 2.75 per cent, with the Bank Rate at 3 per cent and the deposit rate at 2.70 per cent. The economy has been more resilient than expected, with growth of 2.2 per cent in the third quarter, suggesting less spare capacity than previously estimated. CPI inflation was 3.1 per cent in October, and elevated producer and import prices could push consumer prices up in the coming months; the Bank wants to prevent cost pressures from becoming persistent inflation. Future decisions will be guided by incoming data; the next announcement is on 27 January 2027.",
+   "summary_no": "Bank of Canada hevet styringsrenten med 25 basispunkter til 2,75 prosent; bankrenten er 3 prosent og innskuddsrenten 2,70 prosent. Økonomien har vært mer motstandsdyktig enn ventet, med en vekst på 2,2 prosent i tredje kvartal, noe som tyder på mindre ledig kapasitet enn tidligere anslått. KPI-veksten var 3,1 prosent i oktober, og høye produsent- og importpriser kan løfte konsumprisene de nærmeste månedene; banken vil hindre at kostnadspresset blir til vedvarende prisvekst. Videre beslutninger vil avhenge av nye data; neste beslutning kommer 27. januar 2027.",
    "quotes": [
-    "There could be a need to increase the policy rate further, but given uncertainties, Governing Council agreed to proceed carefully.",
-    "In the outlook, inflation is higher and more persistent than in the July Report."
+    "The future path of the policy rate will be guided by the implications of incoming economic data",
+    "This removes the monetary policy stimulus that the economy previously needed"
    ]
   },
   {

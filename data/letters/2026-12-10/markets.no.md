@@ -1,0 +1,30 @@
+# Markedet, torsdag 10. desember 2026
+
+**Hevingen fra Fed og signalet om ytterligere to hevinger i 2027 ga lite netto utslag i aksjemarkedene, mens de amerikanske rentene falt på alle løpetider, et tegn på at markedet ser innstrammingen som et bidrag til å dempe prisveksten fremfor en kilde til økt langsiktig risiko. Teknologi preget handelen: brikkeprodusentene steg markert før resultatene fra Broadcom, men i natt trakk et stanset datasenterprosjekt for kunstig intelligens de amerikanske terminkontraktene ned. Kronen styrket seg litt.**
+
+## Aksjer
+
+- **USA: uendret etter en urolig ettermiddag.** S&P 500 steg 0,01 prosent, Nasdaq Composite 0,15 prosent og Dow falt 0,01 prosent; alle tre hadde falt nær 1 prosent etter at anslagene ble publisert, før de hentet seg inn ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html)). Russell 2000 steg 0,68 prosent. Brikkeaksjene ledet: SOX steg 3,29 prosent og Micron om lag 8 prosent da en begrensning på tilbakekjøp knyttet til selskapets CHIPS Act-støtte falt bort, mens Magnificent Seven-fondet falt 1,49 prosent og Microsoft mer enn 3 prosent; NYSE FANG+ steg 0,71 prosent. Nvidia steg om lag 2 prosent etter å ha levert den forsinkede kvartalsrapporten, som opplyser om undersøkelser fra SEC og justisdepartementet ([CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)). VIX falt 1,1 poeng til 20,7.
+- **Etter stengning: Broadcom opp, terminkontraktene ned.** Broadcom meldte at inntektene fra KI-brikker steg 245 prosent til 22,3 milliarder dollar, og oppjusterte anslaget for KI-inntekter i regnskapsåret 2027 til 125 milliarder dollar; aksjen steg om lag 4 prosent i etterhandelen ([CNBC](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html)). Senere stanset Nscale byggingen av et datasenter til 45 milliarder dollar beregnet for Anthropic mens selskapet søker finansiering ([FT](https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1)), og terminkontraktene på Nasdaq 100 falt mer enn 1 prosent ([CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)). Det tyder på at investorene stiller spørsmål ved om lånefinansiert KI-kapasitet kan finansieres med høyere renter.
+- **Europa: forsvar og banker.** STOXX Europe 600 steg 0,43 prosent, DAX 0,84 prosent, CAC 40 0,79 prosent og FTSE 100 0,24 prosent. Forsvarsaksjene steg 2,7 prosent og bankene 1,5 prosent; Melrose steg 22 prosent etter et oppkjøpsforslag fra et konsortium ledet av Advent og Bain, mens Nexans falt 21 prosent etter å ha avtalt å kjøpe ViaKable ([Reuters](https://www.brecorder.com/news/40452933/european-shares-end-higher-on-defence-boost-ahead-of-fed-decision)).
+- **Norge: ny rekord.** Hovedindeksen steg 0,57 prosent til ny rekord ([DN](https://www.dn.no/bors/bors/oslo-bors/nvidia/oslo-bors-steg-til-ny-rekord/2-1-2086156)) og er opp 27,5 prosent i år.
+- **Asia i morgentimene: brikkeaksjene leder.** KOSPI har steget 2,39 prosent, Nikkei 1,09 prosent og Shanghai Composite 1,05 prosent, mens Hang Seng er uendret; SoftBank steg 5,9 prosent og SK Hynix 4,4 prosent ([AP](https://www.wsbtv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/)).
+
+## Renter og kreditt
+
+- **Lavere renter etter hevingen.** Den amerikanske tiårsrenten falt 6,7 basispunkter til 4,94 prosent, femårsrenten 7,0 basispunkter til 4,78 prosent og 30-årsrenten 5,5 basispunkter. De langsiktige inflasjonsforventningene i USA (5 år om 5 år) falt 5 basispunkter til 2,08 prosent, noe som er forenlig med at markedet mener Feds besluttsomhet reduserer risikoen for høy prisvekst på lang sikt. Markedsprisingen tilsier om lag én heving til fra Fed innen mars.
+- **Europa og Norge følger etter.** Den tyske tiårsrenten falt 4 basispunkter til 3,24 prosent og toårsrenten 2 basispunkter. Den norske tiårsrenten (løpende) falt 3,0 basispunkter til 4,16 prosent. Pengemyndigheten i Hongkong fulgte Fed med en heving ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate)).
+
+## Råvarer og valuta
+
+- **Lavere oljepris.** Brent ble notert til 89,70 dollar ved stengning, om lag 1 prosent lavere, da utsiktene til god tilgang på olje veide tyngre enn nye angrep på tankskip ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10)); AP oppga om lag 89,7 dollar i asiatisk handel ([AP](https://www.wsbtv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/)), mens prisstrømmen viser 87,93 dollar, et fall som ikke lot seg bekrefte. TTF-gass falt 4,4 prosent til 76,0 euro. Gull koster 3 824 dollar etter at en oppgang tidlig på dagen ble reversert som følge av signalet fra Fed ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes)); hvete steg 6,0 prosent da investorer kjøpte etter at prisen hadde falt til det laveste på ni måneder ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report)).
+- **Stabil dollar.** Dollarindeksen er 104,69, EUR/USD 1,0881 og USD/JPY 161,01.
+- **Litt sterkere krone.** EUR/NOK er 10,704, ned 0,11 prosent, og USD/NOK 9,839, ned 0,22 prosent; I-44 var 111,04 ved onsdagens fiksing, lite endret (en oppgang er en svakere krone). Over uken har EUR/NOK steget 0,58 prosent.
+
+{chart: ^GSPC,^STOXX,OSEBX.OL,^N225 | 1m | indexed}
+
+## I dag
+
+- **Norge:** KPI for november (08.00) og Norges Banks Regionalt nettverk (10.00).
+- **Sveits:** SNBs pengepolitiske vurdering (09.30); markedsprisingen tilsa om lag 20 prosent sannsynlighet for at SNB hever renten ([Reuters](https://kfgo.com/2026/12/04/take-five-a-final-rate-reckoning/)).
+- **USA:** KPI for november (14.30), ventet til 3,7 prosent tolvmånedersvekst ([CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)); Nvidias toppsjef vitner for etterretningskomiteen i Representantenes hus.
