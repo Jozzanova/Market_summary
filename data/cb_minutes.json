@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -159,14 +159,13 @@
   {
    "bank": "Swiss National Bank",
    "kind": "decision",
-   "title": "Monetary policy assessment of 24 September 2026",
-   "date": "2026-09-24",
-   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
-   "summary_en": "The SNB left its policy rate unchanged at 0 %, kept the tiered remuneration of sight deposits and restated its willingness to be active in the foreign exchange market as necessary. Inflation has risen since June, from 0.6 % in May to 0.8 % in August, mainly on higher energy prices, while medium-term inflationary pressure has increased only slightly. The conditional forecast, assuming a 0 % policy rate throughout, puts average inflation at 0.7 % in 2026 and 0.8 % in both 2027 and 2028, somewhat higher than in June partly because of the weaker franc. GDP growth is forecast at 1.5–2 % for 2026 and around 1.5 % for 2027. The baseline remains subject to high uncertainty, above all from the Middle East and energy prices; the SNB gave no explicit rate guidance.",
-   "summary_no": "SNB holdt styringsrenten uendret på 0 %, beholdt den trinnvise forrentningen av innskudd og gjentok at banken er villig til å intervenere i valutamarkedet ved behov. Inflasjonen har steget siden juni, fra 0,6 % i mai til 0,8 % i august, hovedsakelig på grunn av høyere energipriser, mens det mellomlangsiktige inflasjonspresset bare har økt svakt. Den betingede prognosen, som forutsetter 0 % styringsrente i hele perioden, viser gjennomsnittlig inflasjon på 0,7 % i 2026 og 0,8 % i både 2027 og 2028, noe høyere enn i juni, dels som følge av svakere franc. BNP-veksten anslås til 1,5–2 % i 2026 og rundt 1,5 % i 2027. Hovedscenarioet er fortsatt svært usikkert, først og fremst på grunn av Midtøsten og energiprisene; SNB ga ingen eksplisitt renteveiledning.",
+   "title": "Monetary policy assessment of 10 December 2026",
+   "date": "2026-12-10",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+   "summary_en": "The SNB kept its policy rate at 0 per cent. Inflation rose from 0.8 per cent in August to 1.4 per cent in November, mainly because of energy, and the Bank sees early signs of broader price increases but only a slight rise in medium-term inflationary pressure. The conditional forecast puts inflation at 0.7 per cent in 2026 and 0.9 per cent in 2027 and 2028, within the price-stability range. Growth is expected at 1.7 per cent this year and about 1.5 per cent in 2027. The Bank remains willing to intervene in the foreign exchange market and names Middle East energy prices and a reassessment of AI expectations as the main risks.",
+   "summary_no": "SNB holdt styringsrenten uendret på 0 prosent. Prisveksten steg fra 0,8 prosent i august til 1,4 prosent i november, hovedsakelig som følge av energiprisene, og banken ser tidlige tegn til bredere prisøkninger, men bare en svak økning i prispresset på mellomlang sikt. Det betingede anslaget gir en prisvekst på 0,7 prosent i 2026 og 0,9 prosent i 2027 og 2028, innenfor intervallet for prisstabilitet. Veksten anslås til 1,7 prosent i år og om lag 1,5 prosent i 2027. Banken er fortsatt villig til å intervenere i valutamarkedet og peker på energiprisene som følge av Midtøsten og en revurdering av forventningene til kunstig intelligens som de viktigste risikoene.",
    "quotes": [
-    "The Swiss National Bank is leaving the SNB policy rate unchanged at 0%.",
-    "The baseline scenario remains subject to high uncertainty, above all because of the situation in the Middle East."
+    "The SNB is also willing to be active in the foreign exchange market as necessary to ensure appropriate monetary conditions."
    ]
   },
   {
