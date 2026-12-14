@@ -1,0 +1,29 @@
+# Markedet, mandag 14. desember 2026
+
+**Rapportene dekker fredagens handel og helgen. Fredag stoppet kursfallet i teknologiaksjene da Broadcoms høyere AI-prognose løftet brikkeprodusentene, mens et oljeprisfall på 6 prosent flyttet tapene over til energiaksjer, Oslo Børs og kronen. Lavere oljepris trakk også rentene ned. Asiatiske aksjer har steget i morgentimene foran en uke med fem rentebeslutninger.**
+
+{chart: ^GSPC,^SOX,^STOXX,OSEBX.OL | 1m | indexed}
+
+## Aksjer
+
+- **USA: brikkeprodusentene hentet seg inn, energi falt.** S&P 500 steg 0,28 prosent og Nasdaq 1,09 prosent, mens Dow falt 0,32 prosent og Russell 2000 0,26 prosent; oppgangen hentet bare inn en liten del av torsdagens fall på 2,9 prosent. Broadcom steg 8,7 prosent etter å ha oppjustert anslaget for AI-inntekter i regnskapsåret 2027 til 125 milliarder dollar ([Nasdaq](https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-better-expected-fiscal-q4-results-and-raised-ai)), noe som tyder på at etterspørselen fra de største kjøperne holder seg selv om finansieringen av datasentre er usikker. Energisektoren falt 4,81 prosent og kraftselskapene 2,50 prosent, mens flyselskapene steg fordi lavere drivstoffpriser bedrer marginene ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil)).
+- **AI-aksjene steg mer enn markedet.** SOX steg 4,24 prosent og NYSE FANG+ 2,35 prosent, mot 0,77 prosent for Magnificent Seven-fondet og 1,32 prosent for AI- og teknologifondet AIQ. Nvidia har nesten halvert seg siden toppen i oktober; handelsminister Howard Lutnicks høring om eksportkontroll for brikker torsdag ses som neste test for selskapet ([Reuters](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html)).
+- **Europa falt med olje og banker.** STOXX Europe 600 falt 0,64 prosent, DAX 1,13 prosent, FTSE 100 0,79 prosent og CAC 40 0,37 prosent; Euro Stoxx-bankindeksen falt 1,99 prosent da rentene falt, noe som reduserer bankenes ventede rentemarginer.
+- **Oslo Børs: årets svakeste dag.** Hovedindeksen falt 2,92 prosent. Equinor falt 5,81 prosent, Aker BP 5,52 prosent og Vår Energi 6,47 prosent; Ole Hvalbye i ABG Sundal Collier kalte det «primært et oljeprisfall» ([E24](https://e24.no/boers-og-finans/i/OyQvMV/oslo-boers-aapner-markant-ned)). I helgen ble det kjent at BP selger sine gjenværende eiendeler i Nordsjøen til Serica Energy for 3,6 milliarder dollar ([FT](https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c)), og at Baker Hughes selger sin subsea-virksomhet til Expro ([WSJ](https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3)).
+- **Asia i morgentimene: oppgang.** Nikkei har steget 1,83 prosent og KOSPI 1,53 prosent, etter fall på 3,8 og 5,4 prosent fredag; Hang Seng er opp 0,17 prosent og Shanghai lite endret. Terminkontraktene på S&P 500 er om lag 0,6 prosent høyere ([Reuters](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html)). VIX falt 3,0 poeng fredag til 23,2.
+
+## Renter og kreditt
+
+- **Lavere renter da oljeprisen falt.** Den amerikanske tiårsrenten falt 4,6 basispunkter til 4,88 prosent, femårsrenten 4,1 basispunkter til 4,73 prosent og trettiårsrenten 3,6 basispunkter til 5,27 prosent. Den tiårige break-even-inflasjonen falt 4 basispunkter til 2,09 prosent, slik at det meste av rentefallet kom gjennom lavere inflasjonskompensasjon, i tråd med oljeprisfallet. Markedsprisingen ved fredagens slutt tilsa at Fed hever med om lag 28 basispunkter 27. januar og ytterligere 16 basispunkter innen 17. mars.
+- **Europa og Japan.** Den tyske tiårsrenten falt 4 basispunkter til 3,20 prosent og toårsrenten 6 basispunkter til 2,97 prosent, mens trettiårsrenten steg 1 basispunkt. Den japanske tiårsrenten falt 9,5 basispunkter fredag til 2,59 prosent.
+- **Norge.** Den norske tiårsrenten (løpende) var lite endret på 4,13 prosent, mens femårsrenten falt 3,4 basispunkter til 4,22 prosent og ettårsrenten 2,8 basispunkter til 4,78 prosent.
+
+## Råvarer og valuta
+
+- **Oljeprisen på det laveste på fire måneder, deretter mer stabil.** Brent falt 6 prosent fredag til 84,77 dollar etter at regjeringsskiftet i Israel og vedtaket i Representantenes hus om å begrense USAs militære engasjement reduserte risikoen for et nytt angrep på Iran ([FT](https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018)). I morgentimene har prisen steget 0,8 prosent til 85,42 dollar ([Reuters](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html)). TTF-gass falt 4,45 prosent til 74,7 euro. Gull koster 3 723 dollar, ned 0,55 prosent, og aluminium har falt 4,34 prosent som følge av ventet bedre tilgang ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze)).
+- **Dollaren fast, yenen nær 161.** Dollarindeksen er 105,49 og EUR/USD 1,0790, etter et bunnivå på 20 måneder på 1,0754 forrige uke; USD/JPY er 161,41, nær det høyeste på fire måneder.
+- **Kronen svakere med oljeprisen.** I-44 steg 0,78 prosent til 111,35 ved fredagens fiksing (en oppgang er en svakere krone), og EUR/NOK er 10,750 og USD/NOK 9,966 i morgentimene. Lavere oljepris svekker Norges bytteforhold overfor utlandet, og økonomer sitert av E24 peker også på høyere amerikanske renter og lavere risikovilje, der investorer foretrekker større valutaer fremfor kronen ([E24](https://e24.no/boers-og-finans/i/xJ31J8/markant-kronefall-er-litt-saarbar)).
+
+## I dag
+
+G20-toppmøtet åpner i Miami, og SSB legger frem konjunkturtendensene klokken 08.00. Ingen viktige tall fra USA eller euroområdet er ventet. Resten av uken er tett: amerikanske produsentpriser tirsdag, Riksbanken og amerikansk detaljhandel onsdag, og Norges Bank, Bank of England og ESB torsdag.
