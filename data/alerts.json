@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-14T05:09:11Z",
+ "updated": "2026-12-15T05:09:03Z",
  "events": [
+  {
+   "id": "^KS11:2026-12-15",
+   "time": "2026-12-15T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EKS11",
+   "text_en": "The KOSPI fell 4.2 per cent to 4,918 on 15 December 2026.",
+   "text_no": "KOSPI falt 4,2 prosent til 4 918 2026-12-15.",
+   "value": {
+    "symbol": "^KS11",
+    "last": 4917.81,
+    "d1": -4.159,
+    "unit": "%"
+   }
+  },
   {
    "id": "^SOX:2026-12-11",
    "time": "2026-12-12T05:05:00Z",
@@ -321,23 +338,6 @@
     "symbol": "^SOX",
     "last": 9186.71,
     "d1": 4.694,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^KS11:2026-11-27",
-   "time": "2026-11-28T05:05:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EKS11",
-   "text_en": "The KOSPI rose 4.3 per cent to 4,916 on 27 November 2026 (live print, session not closed).",
-   "text_no": "KOSPI steg 4,3 prosent til 4 916 2026-11-27 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^KS11",
-    "last": 4915.68,
-    "d1": 4.34,
     "unit": "%"
    }
   }
