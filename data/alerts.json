@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-16T05:09:19Z",
+ "updated": "2026-12-17T05:08:30Z",
  "events": [
+  {
+   "id": "^SOX:2026-12-16",
+   "time": "2026-12-17T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ESOX",
+   "text_en": "The SOX semiconductor index rose 6.0 per cent to 9,370 on 16 December 2026 (live print, session not closed).",
+   "text_no": "Halvlederindeksen SOX steg 6,0 prosent til 9 370 2026-12-16 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^SOX",
+    "last": 9369.93,
+    "d1": 5.992,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^N225:2026-12-17",
+   "time": "2026-12-17T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EN225",
+   "text_en": "The Nikkei 225 rose 2.7 per cent to 59,624 on 17 December 2026.",
+   "text_no": "Nikkei 225 steg 2,7 prosent til 59 624 2026-12-17.",
+   "value": {
+    "symbol": "^N225",
+    "last": 59624.11,
+    "d1": 2.742,
+    "unit": "%"
+   }
+  },
   {
    "id": "^KS11:2026-12-15",
    "time": "2026-12-15T05:05:00Z",
@@ -304,40 +338,6 @@
     "symbol": "^SOX",
     "last": 9883.19,
     "d1": 4.709,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^KS11:2026-11-30",
-   "time": "2026-11-30T05:05:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EKS11",
-   "text_en": "The KOSPI rose 4.8 per cent to 5,152 on 30 November 2026.",
-   "text_no": "KOSPI steg 4,8 prosent til 5 152 2026-11-30.",
-   "value": {
-    "symbol": "^KS11",
-    "last": 5151.66,
-    "d1": 4.801,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^SOX:2026-11-27",
-   "time": "2026-11-28T05:05:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5ESOX",
-   "text_en": "The SOX semiconductor index rose 4.7 per cent to 9,187 on 27 November 2026 (live print, session not closed).",
-   "text_no": "Halvlederindeksen SOX steg 4,7 prosent til 9 187 2026-11-27 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^SOX",
-    "last": 9186.71,
-    "d1": 4.694,
     "unit": "%"
    }
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -107,14 +107,14 @@
   {
    "bank": "Riksbank",
    "kind": "decision",
-   "title": "Policy rate raised to 2 per cent",
-   "date": "2026-11-04",
-   "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-raised-to-2-per-cent/",
-   "summary_en": "On 4 November 2026 the Riksbank's Executive Board raised the policy rate by 0.25 percentage points to 2 per cent, effective 11 November, the first increase since the cut to 1.75 per cent in September 2025. CPIF inflation was 1.5 per cent in September, held down by temporary fiscal measures; excluding those it was 3 per cent, and the underlying measure excluding energy was 1.6 per cent, slightly below forecast, but cost pressures remain above normal and inflation is expected to rise above 2 per cent next year as activity normalises, supply disruptions persist and the weaker krona feeds through. If the outlook for inflation and activity holds, the Riksbank assesses that the policy rate will likely be raised further in the coming year, in line with the September forecast; the next Monetary Policy Report follows on 16 December. No reservations were recorded.",
-   "summary_no": "Den 4. november 2026 hevet Riksbankens direksjon styringsrenten med 0,25 prosentpoeng til 2 prosent, gjeldende fra 11. november, den første hevingen siden kuttet til 1,75 prosent i september 2025. KPIF-inflasjonen var 1,5 prosent i september, holdt nede av midlertidige finanspolitiske tiltak; uten disse var den 3 prosent, og det underliggende målet uten energi var 1,6 prosent, litt under prognosen, men kostnadspresset er fortsatt over normalen, og inflasjonen ventes å stige over 2 prosent neste år etter hvert som aktiviteten normaliseres, forsyningsforstyrrelsene vedvarer og den svakere kronen slår inn. Dersom utsiktene for inflasjon og aktivitet står seg, vurderer Riksbanken at renten trolig heves videre det kommende året, i tråd med prognosen fra september; neste pengepolitiske rapport kommer 16. desember. Ingen dissens er notert.",
+   "title": "Policy rate unchanged at 2 per cent",
+   "date": "2026-12-16",
+   "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-unchanged-at-2-per-cent",
+   "summary_en": "On 16 December 2026 the Riksbank's Executive Board left the policy rate unchanged at 2 per cent, effective 23 December, after the hike in November. Stronger economic conditions, higher company costs and a weaker krona are expected to add to inflationary pressures, but the Riksbank assesses the risk of inflation becoming too high as somewhat lower than before, since underlying inflation has come in below expectations and supply disruptions have eased. If the outlook holds, the policy rate is expected to be raised again some way into 2027; the probability of a hike at the beginning of the year is now somewhat lower, and the rate forecast is 2.38 per cent in the fourth quarter of 2027. The press release reports no reservation; the minutes follow on 22 December.",
+   "summary_no": "Den 16. desember 2026 holdt Riksbankens direksjon styringsrenten uendret på 2 prosent, gjeldende fra 23. desember, etter hevingen i november. Bedre konjunkturer, høyere kostnader for bedriftene og en svakere krone ventes å bidra til økt prispress, men Riksbanken vurderer risikoen for at prisveksten blir for høy som noe lavere enn før, siden den underliggende prisveksten har vært lavere enn ventet og forsyningsforstyrrelsene har avtatt. Dersom utsiktene står seg, ventes styringsrenten å bli hevet igjen et stykke ut i 2027; sannsynligheten for en heving tidlig på året er nå noe lavere, og renteprognosen er 2,38 prosent i fjerde kvartal 2027. Pressemeldingen omtaler ingen dissens; protokollen publiseres 22. desember.",
    "quotes": [
-    "The Riksbank has therefore decided to raise the policy rate by 0.25 percentage points to 2 per cent.",
-    "The Riksbank assesses that it is likely that the policy rate will be raised further in the coming year."
+    "the policy rate is expected to be raised again some way into 2027",
+    "the risk of inflation becoming too high is assessed as somewhat lower than before"
    ]
   },
   {
