@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-17T05:08:30Z",
+ "updated": "2026-12-18T05:07:54Z",
  "events": [
+  {
+   "id": "USDNOK=X:2026-12-18",
+   "time": "2026-12-18T05:05:00Z",
+   "severity": "medium",
+   "kind": "fx",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/USDNOK%3DX",
+   "text_en": "USD/NOK fell 1.4 per cent to 10.0028 on 18 December 2026. A fall is a stronger krone.",
+   "text_no": "USD/NOK falt 1,4 prosent til 10,0028 2026-12-18. Nedgang betyr sterkere krone.",
+   "value": {
+    "symbol": "USDNOK=X",
+    "last": 10.0028,
+    "d1": -1.386,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^GSPC:2026-12-17",
+   "time": "2026-12-18T05:05:00Z",
+   "severity": "high",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC",
+   "text_en": "The S&P 500 rose 3.2 per cent to 7,197 on 17 December 2026 (live print, session not closed).",
+   "text_no": "S&P 500 steg 3,2 prosent til 7 197 2026-12-17 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^GSPC",
+    "last": 7196.6,
+    "d1": 3.191,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^IXIC:2026-12-17",
+   "time": "2026-12-18T05:05:00Z",
+   "severity": "high",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EIXIC",
+   "text_en": "The Nasdaq Composite rose 4.1 per cent to 24,420 on 17 December 2026 (live print, session not closed).",
+   "text_no": "Nasdaq Composite steg 4,1 prosent til 24 420 2026-12-17 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^IXIC",
+    "last": 24420.18,
+    "d1": 4.144,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^SOX:2026-12-17",
+   "time": "2026-12-18T05:05:00Z",
+   "severity": "high",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ESOX",
+   "text_en": "The SOX semiconductor index rose 8.6 per cent to 10,180 on 17 December 2026 (live print, session not closed).",
+   "text_no": "Halvlederindeksen SOX steg 8,6 prosent til 10 180 2026-12-17 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^SOX",
+    "last": 10180.03,
+    "d1": 8.646,
+    "unit": "%"
+   }
+  },
+  {
+   "id": "^VIX:2026-12-17",
+   "time": "2026-12-18T05:05:00Z",
+   "severity": "medium",
+   "kind": "equity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EVIX",
+   "text_en": "The VIX fell 3.4 points to 20.4 on 17 December 2026 (live print, session not closed).",
+   "text_no": "VIX falt 3,4 poeng til 20,4 2026-12-17 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "^VIX",
+    "last": 20.38,
+    "d1": -3.39,
+    "unit": "pt"
+   }
+  },
   {
    "id": "^SOX:2026-12-16",
    "time": "2026-12-17T05:05:00Z",
@@ -253,91 +338,6 @@
     "symbol": "^N225",
     "last": 59944.73,
     "d1": -2.703,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^KS11:2026-12-04",
-   "time": "2026-12-05T05:06:00Z",
-   "severity": "high",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EKS11",
-   "text_en": "The KOSPI fell 5.0 per cent to 5,242 on 4 December 2026 (live print, session not closed).",
-   "text_no": "KOSPI falt 5,0 prosent til 5 242 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^KS11",
-    "last": 5241.55,
-    "d1": -5.015,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^VIX:2026-12-04",
-   "time": "2026-12-05T05:06:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EVIX",
-   "text_en": "The VIX rose 3.2 points to 21.7 on 4 December 2026 (live print, session not closed).",
-   "text_no": "VIX steg 3,2 poeng til 21,7 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^VIX",
-    "last": 21.67,
-    "d1": 3.21,
-    "unit": "pt"
-   }
-  },
-  {
-   "id": "^KS11:2026-12-03",
-   "time": "2026-12-03T05:06:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EKS11",
-   "text_en": "The KOSPI rose 3.5 per cent to 5,537 on 3 December 2026.",
-   "text_no": "KOSPI steg 3,5 prosent til 5 537 2026-12-03.",
-   "value": {
-    "symbol": "^KS11",
-    "last": 5537.02,
-    "d1": 3.518,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "BZ=F:2026-12-02",
-   "time": "2026-12-02T05:06:00Z",
-   "severity": "medium",
-   "kind": "commodity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/BZ%3DF",
-   "text_en": "Brent crude rose 6.4 per cent to 95.02 on 2 December 2026.",
-   "text_no": "Brent-oljen steg 6,4 prosent til 95,02 2026-12-02.",
-   "value": {
-    "symbol": "BZ=F",
-    "last": 95.02,
-    "d1": 6.405,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^SOX:2026-12-01",
-   "time": "2026-12-02T05:05:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5ESOX",
-   "text_en": "The SOX semiconductor index rose 4.7 per cent to 9,883 on 1 December 2026 (live print, session not closed).",
-   "text_no": "Halvlederindeksen SOX steg 4,7 prosent til 9 883 2026-12-01 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^SOX",
-    "last": 9883.19,
-    "d1": 4.709,
     "unit": "%"
    }
   }

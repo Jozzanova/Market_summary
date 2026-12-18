@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -31,13 +31,13 @@
    "bank": "ECB",
    "kind": "decision",
    "title": "Monetary policy decisions",
-   "date": "2026-10-29",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-   "summary_en": "The Governing Council kept the three key ECB interest rates unchanged on 29 October: deposit facility 2.50 per cent, main refinancing operations 2.65 per cent and marginal lending facility 2.90 per cent, following the 25 bp increase in September. It noted that energy prices have continued to rise, posing upside risks to inflation and downside risks to growth, but that underlying inflation has remained broadly stable and wages show no material response so far, while tighter borrowing conditions since the last meeting should dampen both inflation and growth. The Council said it remains well positioned to navigate elevated uncertainty, will follow a data-dependent, meeting-by-meeting approach and is not pre-committing to a rate path. No vote split is reported in the press release.",
-   "summary_no": "ESBs råd holdt de tre styringsrentene uendret 29. oktober: innskuddsrenten 2,50 prosent, refinansieringsrenten 2,65 prosent og marginal utlånsrente 2,90 prosent, etter hevingen på 25 basispunkter i september. Rådet pekte på at energiprisene har fortsatt å stige og gir oppsiderisiko for inflasjonen og nedsiderisiko for veksten, men at den underliggende inflasjonen har vært stabil og lønningene så langt ikke har reagert vesentlig, samtidig som strammere lånevilkår siden forrige møte ventes å dempe både inflasjon og vekst. Rådet sier det er godt posisjonert til å håndtere den høye usikkerheten, vil følge en dataavhengig tilnærming fra møte til møte og binder seg ikke til noen rentebane. Pressemeldingen oppgir ingen stemmefordeling.",
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "summary_en": "The Governing Council raised its three key rates by 25 basis points, taking the deposit facility rate to 2.75 per cent from 23 December, its third increase this year. It judged that the energy shock that began in March has proved more persistent and that tighter financing conditions are needed to limit its spread to broader inflation and keep expectations anchored. Staff now project headline inflation of 3.1 per cent in 2026 and 2027, 2.3 per cent in 2028 and 2.0 per cent in 2029, and growth of 1.1 per cent in 2026 and 1.4 per cent thereafter. Growth risks are tilted to the downside and inflation risks, still on the upside, have become more balanced. The Council does not pre-commit to a rate path and will decide meeting by meeting.",
+   "summary_no": "ESBs råd hevet de tre styringsrentene med 25 basispunkter, slik at innskuddsrenten blir 2,75 prosent fra 23. desember, den tredje hevingen i år. Rådet vurderte at energisjokket som startet i mars har vist seg mer vedvarende, og at strammere finansielle forhold trengs for å begrense spredningen til bredere prisvekst og holde forventningene forankret. Staben anslår nå prisveksten til 3,1 prosent i 2026 og 2027, 2,3 prosent i 2028 og 2,0 prosent i 2029, og veksten til 1,1 prosent i 2026 og 1,4 prosent deretter. Risikoen for veksten er på nedsiden, mens risikoen for prisveksten fortsatt er på oppsiden, men mer balansert. Rådet forplikter seg ikke til en rentebane og beslutter fra møte til møte.",
    "quotes": [
-    "The Governing Council today decided to keep the three key ECB interest rates unchanged.",
-    "Energy prices have continued to rise, posing upside risks to the inflation outlook and downside risks to the growth outlook."
+    "The Governing Council is not pre-committing to a particular rate path.",
+    "The energy shock that started in March has proved more persistent over recent months."
    ]
   },
   {
@@ -56,52 +56,50 @@
   {
    "bank": "Bank of England",
    "kind": "decision",
-   "title": "Monetary Policy Summary, November 2026: Bank Rate increased to 4 %",
-   "date": "2026-11-05",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-   "summary_en": "At its meeting ending on 4 November 2026 the MPC voted by a majority of 8–1 to increase Bank Rate by 0.25 percentage points to 4 per cent; Catherine L Mann preferred a 0.5 point increase to 4.25 per cent. The Committee cited the Middle East conflict, now in its ninth month, which has pushed energy prices up further; CPI inflation rose to 3.5 per cent in September and is now expected to reach around 5 per cent by the middle of next year before falling back. While evidence of knock-on effects on other prices and wages remains limited, the Committee judged the risk of material second-round effects had risen since September, many measures of underlying inflation are no longer falling, and activity has been stronger than expected. Monetary policy is not on a pre-set path: the Committee will assess the evidence at each meeting, focusing on pay, pricing behaviour and slack. The next decision is due on 17 December 2026.",
-   "summary_no": "På møtet som ble avsluttet 4. november 2026 stemte MPC med 8 mot 1 for å heve Bank Rate med 0,25 prosentpoeng til 4 prosent; Catherine L Mann foretrakk en heving på 0,5 prosentpoeng til 4,25 prosent. Komiteen viste til konflikten i Midtøsten, nå i sin niende måned, som har drevet energiprisene ytterligere opp; KPI-inflasjonen steg til 3,5 prosent i september og ventes nå å nå rundt 5 prosent ved midten av neste år før den faller tilbake. Selv om det fortsatt er begrensede tegn til smitteeffekter på andre priser og lønninger, vurderte komiteen at risikoen for vesentlige andrerundeeffekter har økt siden september, at mange mål på underliggende inflasjon ikke lenger faller, og at aktiviteten har vært sterkere enn ventet. Pengepolitikken følger ingen forhåndsbestemt bane: komiteen vil vurdere ny informasjon på hvert møte, med vekt på lønninger, prisatferd og ledig kapasitet. Neste rentebeslutning kommer 17. desember 2026.",
+   "title": "Monetary Policy Summary, December 2026",
+   "date": "2026-12-17",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "summary_en": "The MPC held Bank Rate at 4 per cent by a 5–4 vote; Bailey, Breeden, Dhingra, Ramsden and Taylor voted to hold, while Greene, Lombardelli, Mann and Pill preferred an increase to 4.25 per cent. Energy prices have fallen since November but remain above pre-conflict levels, and second-round effects on pay and prices have so far been limited. The staff update puts the inflation peak at around 4 per cent in mid-2027, down from about 5 per cent in the November projection. The majority wanted more evidence on pay, pricing and slack, and said a further increase as soon as February is possible.",
+   "summary_no": "Pengepolitisk komité holdt renten uendret på 4 prosent med 5 mot 4 stemmer; Bailey, Breeden, Dhingra, Ramsden og Taylor stemte for uendret rente, mens Greene, Lombardelli, Mann og Pill ville heve til 4,25 prosent. Energiprisene har falt siden november, men er fortsatt over nivået før konflikten, og ringvirkningene til lønns- og prisdannelsen har så langt vært begrensede. Stabens oppdatering anslår toppen i prisveksten til om lag 4 prosent midt i 2027, ned fra om lag 5 prosent i novemberanslaget. Flertallet ville ha mer informasjon om lønn, prissetting og ledig kapasitet, og skrev at en ny heving allerede i februar er mulig.",
    "quotes": [
-    "voted by a majority of 8–1 to increase Bank Rate by 0.25 percentage points, to 4%.",
-    "It is now expected to rise to around 5% by the middle of next year."
+    "The Committee will adjust Bank Rate as necessary to ensure CPI inflation returns to the 2% target in the medium term."
    ]
   },
   {
    "bank": "Bank of England",
    "kind": "minutes",
-   "title": "Minutes of the Monetary Policy Committee meeting ending on 4 November 2026",
-   "date": "2026-11-05",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-   "summary_en": "The minutes, published with the decision, record the 8–1 vote to raise Bank Rate to 4 per cent (Bailey, Breeden, Dhingra, Greene, Lombardelli, Pill, Ramsden and Taylor in favour; Mann for 0.5 points). Most members judged policy still restrictive, but the Committee was less confident that the stance would return inflation to target in a timely way given the energy-price shock and rising risk of second-round effects. Members' views on the path ahead diverged: Bailey saw a case for a further rise if energy risks stayed high; Greene, Lombardelli and Pill expected further rises, possibly in the near term; Taylor described the move as a 'one-for-now' insurance hike, not the start of a hiking cycle; Dhingra said holding rates higher for longer would need clear evidence of stronger pricing power and purchasing power. Mann argued the economy may have crossed a threshold where inflation becomes more persistent and that a 0.5 point rise was needed for credibility. Energy prices were identified as the main source of uncertainty.",
-   "summary_no": "Referatet, publisert sammen med beslutningen, viser avstemningen 8 mot 1 for å heve Bank Rate til 4 prosent (Bailey, Breeden, Dhingra, Greene, Lombardelli, Pill, Ramsden og Taylor for; Mann for 0,5 prosentpoeng). De fleste medlemmene mente politikken fortsatt var innstrammende, men komiteen var mindre sikker på at innretningen ville bringe inflasjonen tilbake til målet i tide, gitt energiprissjokket og økt risiko for andrerundeeffekter. Medlemmenes syn på veien videre spriket: Bailey så grunnlag for en ytterligere heving dersom energirisikoen forble høy; Greene, Lombardelli og Pill ventet flere hevinger, muligens på kort sikt; Taylor beskrev hevingen som en «one-for-now»-forsikring og ikke starten på en hevingssyklus; Dhingra sa at å holde renten høy lenger krever klare tegn til sterkere prissettingsmakt og kjøpekraft. Mann argumenterte for at økonomien kan ha krysset en terskel der inflasjonen blir mer vedvarende, og at en heving på 0,5 prosentpoeng var nødvendig for troverdigheten. Energiprisene ble pekt ut som den viktigste usikkerheten.",
+   "title": "Minutes of the Monetary Policy Committee meeting ending 16 December 2026",
+   "date": "2026-12-17",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "summary_en": "The minutes show a committee split on timing rather than direction. The five members in the majority judged that a lower projected inflation peak reduces the risk of knock-on effects and that the February forecast round will give a firmer basis for a decision. The four who voted for a hike argued that underlying disinflation has stalled, that above-target inflation risks feeding into wage and price setting, and that delay could require more tightening later. Activity has been more resilient than expected, partly on AI-related investment, and services inflation remains sticky.",
+   "summary_no": "Referatet viser en komité som er delt om tidspunktet, ikke retningen. De fem i flertallet mente at en lavere anslått topp i prisveksten reduserer risikoen for ringvirkninger, og at prognoserunden i februar gir et bedre grunnlag for en beslutning. De fire som stemte for en heving, mente at nedgangen i den underliggende prisveksten har stoppet opp, at prisvekst over målet kan påvirke lønns- og prisdannelsen, og at det å vente kan kreve mer innstramming senere. Aktiviteten har vært mer robust enn ventet, delvis som følge av KI-relaterte investeringer, og prisveksten på tjenester er fortsatt seig.",
    "quotes": [
-    "One member voted to increase Bank Rate by 0.5 percentage points, to 4.25%.",
-    "Monetary policy is not on a pre-set path."
+    "policy needs to be more restrictive to put greater downward pressure on inflation (Lombardelli)"
    ]
   },
   {
    "bank": "Norges Bank",
    "kind": "decision",
-   "title": "Policy rate kept unchanged at 4.5 per cent",
-   "date": "2026-11-05",
-   "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-11-05-rate/",
-   "summary_en": "At its meeting on 4 November 2026 Norges Bank's Monetary Policy and Financial Stability Committee decided unanimously to keep the policy rate unchanged at 4.5 per cent, the level set by the September increase. Twelve-month CPI inflation was 3.4 per cent in September and CPI-ATE 3.0 per cent, and domestically produced goods and services inflation remains elevated and higher than projected in September, while the krone has appreciated and is stronger than assumed and energy prices remain high owing to the Middle East conflicts. Unemployment has changed little, employment rose slightly more than expected and capacity utilisation appears slightly below normal. The Committee judges that a restrictive policy is still needed but does not want to restrict the economy more than necessary; it will likely be necessary to keep the policy rate elevated for a time, and the Committee is prepared to raise the rate if warranted by the inflation outlook. New forecasts follow with the decision on 17 December 2026.",
-   "summary_no": "På møtet 4. november 2026 besluttet Norges Banks komité for pengepolitikk og finansiell stabilitet enstemmig å holde styringsrenten uendret på 4,5 prosent, nivået fra hevingen i september. Tolvmånedersveksten i KPI var 3,4 prosent i september og KPI-JAE 3,0 prosent, og prisveksten på norskproduserte varer og tjenester er fortsatt høy og høyere enn anslått i september, mens kronen har styrket seg og er sterkere enn lagt til grunn, og energiprisene holder seg høye som følge av konfliktene i Midtøsten. Arbeidsledigheten har endret seg lite, sysselsettingen har økt litt mer enn ventet, og kapasitetsutnyttingen ser ut til å være litt under et normalt nivå. Komiteen mener det fortsatt er behov for en innstrammende pengepolitikk, men vil ikke stramme til mer enn nødvendig; det vil trolig være nødvendig å holde renten oppe en tid, og komiteen er forberedt på å heve renten dersom inflasjonsutsiktene tilsier det. Nye prognoser kommer med rentebeslutningen 17. desember 2026.",
+   "title": "Policy rate kept unchanged at 4.5 percent",
+   "date": "2026-12-17",
+   "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-17-rate/",
+   "summary_en": "The Monetary Policy and Financial Stability Committee unanimously kept the policy rate at 4.5 per cent. Underlying inflation has been a little above projections, electricity prices have risen more than expected and the krone is somewhat weaker than assumed, while the labour market is a little stronger and wage growth lower. The new path is a little higher than in September and peaks at 4.7 per cent in the second quarter of 2027 before declining gradually from late 2027; inflation is projected to reach 2 per cent in 2029. The Committee said it may become necessary to raise the policy rate.",
+   "summary_no": "Komiteen for pengepolitikk og finansiell stabilitet holdt enstemmig styringsrenten uendret på 4,5 prosent. Den underliggende prisveksten har vært litt høyere enn anslått, strømprisene har steget mer enn ventet og kronen er noe svakere enn lagt til grunn, mens arbeidsmarkedet er litt strammere og lønnsveksten lavere. Den nye rentebanen er litt høyere enn i september og når en topp på 4,7 prosent i andre kvartal 2027 før den gradvis avtar fra slutten av 2027; prisveksten ventes å nå 2 prosent i 2029. Komiteen skrev at det kan bli behov for å sette renten opp.",
    "quotes": [
-    "Inflation is too high. It will likely be necessary to keep the policy rate elevated for a time.",
-    "The Committee is prepared to raise the policy rate if warranted by the inflation outlook."
+    "Given the current outlook, the Committee believes it may become necessary to raise the policy rate",
+    "The Committee does not want to restrain the economy more than needed."
    ]
   },
   {
    "bank": "Norges Bank",
    "kind": "minutes",
-   "title": "Monetary policy statement and summary of the Committee's deliberations, November 2026",
-   "date": "2026-11-05",
-   "url": "https://www.norges-bank.no/en/topics/monetary-policy/Monetary-policy-meetings/2026/november-2026/",
-   "summary_en": "Norges Bank publishes no minutes; the closest equivalent is the monetary policy statement and the summary of the Committee's deliberations on the meeting page. The Committee decided unanimously to keep the policy rate at 4.5 per cent, with the overnight lending rate at 5.5 per cent and the reserve rate at 3.5 per cent. The deliberations note that inflation has been above target for several years, that energy prices remain elevated because of the Middle East conflicts, and that domestically produced inflation and labour cost growth are higher than projected, while the stronger krone and lower market rate expectations pull the other way. Members agreed that restrictive policy is still needed, that the rate will likely need to stay elevated for a while, and that the Committee is prepared to raise the rate if the inflation outlook warrants it. The risk that high inflation over time becomes stickier and harder to bring down was singled out.",
-   "summary_no": "Norges Bank publiserer ikke referater; det nærmeste er pengepolitisk vurdering og oppsummeringen av komiteens drøftinger på møtesiden. Komiteen besluttet enstemmig å holde styringsrenten på 4,5 prosent, med D-lånsrente 5,5 prosent og reserverente 3,5 prosent. Drøftingene viser at inflasjonen har vært over målet i flere år, at energiprisene holder seg høye på grunn av konfliktene i Midtøsten, og at prisveksten på norskproduserte varer og tjenester og veksten i arbeidskostnadene er høyere enn anslått, mens en sterkere krone og lavere markedsrenteforventninger trekker i motsatt retning. Medlemmene var enige om at det fortsatt trengs en innstrammende pengepolitikk, at renten trolig må holdes oppe en stund, og at komiteen er beredt til å heve renten dersom inflasjonsutsiktene tilsier det. Risikoen for at høy inflasjon over tid blir mer seiglivet og vanskeligere å få ned ble trukket fram.",
+   "title": "Monetary policy assessment, December 2026",
+   "date": "2026-12-17",
+   "url": "https://www.norges-bank.no/en/topics/monetary-policy/Monetary-policy-meetings/2026/december-2026/",
+   "summary_en": "The assessment records that members agreed a restrictive policy is still needed but differed on the need for further tightening. Some members believed that a higher policy rate would be needed, while others were uncertain whether it would become necessary to raise the rate. A weaker krone or stronger external price pressures could require a higher rate than envisaged; a weaker labour market or lower wage growth could allow a lower one. The Committee is particularly vigilant to signs of continued elevated inflation.",
+   "summary_no": "Vurderingen viser at medlemmene var enige om at det fortsatt er behov for en stram pengepolitikk, men vurderte behovet for ytterligere innstramming ulikt. Noen medlemmer mente det vil bli behov for en høyere styringsrente, mens andre var usikre på om det vil bli nødvendig å sette renten opp. En svakere krone eller sterkere prispress ute kan tilsi en høyere rente enn i banen; et svakere arbeidsmarked eller lavere lønnsvekst kan tilsi en lavere. Komiteen er særlig på vakt overfor tegn til vedvarende høy prisvekst.",
    "quotes": [
-    "The krone has appreciated and is stronger than assumed."
+    "we are particularly vigilant to signs of continued elevated inflation"
    ]
   },
   {
@@ -133,14 +131,13 @@
   {
    "bank": "Bank of Japan",
    "kind": "decision",
-   "title": "Statement on Monetary Policy",
-   "date": "2026-10-30",
-   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
-   "summary_en": "At the 29–30 October meeting the Policy Board decided by an 8–1 majority to keep the guideline for money market operations unchanged, encouraging the uncollateralized overnight call rate to remain at around 1.25 per cent. Takata Hajime dissented, arguing that with underlying CPI inflation having reached the price stability target the Bank had entered a new phase in which it needed to step up the pace of bringing the policy rate closer to neutral, and proposed 1.5 per cent; the proposal was defeated. The Board also decided unanimously to raise the pace of ETF sales from about 330 billion yen to about 860 billion yen per year (book value) from January 2027. The Outlook Report was released alongside; the Summary of Opinions was published on 10 November and the minutes are due on 23 December.",
-   "summary_no": "På møtet 29.–30. oktober besluttet pengepolitisk komité med 8 mot 1 stemme å holde retningslinjen for markedsoperasjoner uendret, slik at den usikrede overnattenrenten holdes på rundt 1,25 prosent. Takata Hajime stemte imot og mente at Banken, nå som underliggende KPI-inflasjon har nådd prisstabilitetsmålet, er i en ny fase der den må øke tempoet i å bringe styringsrenten nærmere nøytral rente; han foreslo 1,5 prosent, men forslaget falt. Komiteen vedtok også enstemmig å øke tempoet i salget av ETF-er fra om lag 330 til om lag 860 milliarder yen per år (bokført verdi) fra januar 2027. Oppsummeringen av synspunkter ble publisert 10. november, og referatet kommer 23. desember.",
+   "title": "Change in the Guideline for Money Market Operations",
+   "date": "2026-12-18",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "summary_en": "The Policy Board raised the uncollateralised overnight call rate target to around 1.5 per cent by a 7–2 vote, effective 21 December, its third increase this year. The Bank judges that underlying CPI inflation is broadly consistent with the 2 per cent target and that financial conditions remain accommodative, while firms are increasingly passing on wage increases and higher costs. Asada dissented to examine the lagged effects of past hikes, and Sato because uncertainties in both directions have increased. The Bank will continue to raise the policy rate in response to activity, prices and financial conditions.",
+   "summary_no": "Styret hevet målet for dag-til-dag-renten til om lag 1,5 prosent med 7 mot 2 stemmer, gjeldende fra 21. desember, den tredje hevingen i år. Banken vurderer at den underliggende prisveksten er om lag i tråd med målet på 2 prosent og at de finansielle forholdene fortsatt er ekspansive, mens bedriftene i økende grad velter lønns- og kostnadsøkninger over i prisene. Asada dissenterte for å vurdere de forsinkede virkningene av tidligere hevinger, og Sato fordi usikkerheten i begge retninger har økt. Banken vil fortsette å heve styringsrenten i takt med utviklingen i aktivitet, priser og finansielle forhold.",
    "quotes": [
-    "The Bank will encourage the uncollateralized overnight call rate to remain at around 1.25 percent.",
-    "the Bank needs to step up the pace of bringing the policy interest rate closer to the neutral interest rate"
+    "the Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation"
    ]
   },
   {
