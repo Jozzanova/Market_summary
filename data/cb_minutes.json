@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -143,14 +143,14 @@
   {
    "bank": "Bank of Japan",
    "kind": "minutes",
-   "title": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
-   "date": "2026-11-10",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
-   "summary_en": "Members assessed that Japan's economy has recovered moderately with some weakness, partly from the Middle East situation, and that underlying CPI inflation is now at a level generally consistent with the 2 per cent target, with headline CPI projected to exceed 3 per cent toward fiscal year-end. The majority favoured holding at 1.25 per cent for now to examine risks and financial conditions and to assess the cumulative effects of past hikes, while agreeing that the Bank should continue to raise the policy rate as the outlook materialises. Several opinions pressed for a faster move toward the neutral rate, including the view that the neutral rate is considerably above 1 per cent; one called for reaching neutral at an early stage to allow nimble responses in either direction. Risks flagged include second-round effects of oil-driven inflation, next spring's wage negotiations, the weaker anchoring of 2 per cent expectations than in the US and Europe, and the lagged drag of past hikes.",
-   "summary_no": "Medlemmene vurderte at japansk økonomi har tatt seg moderat opp, med noe svakhet delvis som følge av situasjonen i Midtøsten, og at underliggende KPI-inflasjon nå ligger på et nivå som i hovedsak er i tråd med 2-prosentmålet, mens samlet KPI ventes å overstige 3 prosent mot slutten av regnskapsåret. Flertallet ville holde renten på 1,25 prosent for å vurdere risikoene, de finansielle forholdene og de samlede virkningene av tidligere hevinger, men var enige om at Banken bør fortsette å heve renten etter hvert som utsiktene realiseres. Flere synspunkter presset på for raskere bevegelse mot nøytral rente, blant annet at nøytral rente ligger betydelig over 1 prosent; ett medlem ville nå nøytralt nivå tidlig for å kunne reagere raskt i begge retninger. Risikoer som ble trukket fram er annenrundeeffekter av oljedrevet prisvekst, vårens lønnsoppgjør, svakere forankring av inflasjonsforventningene enn i USA og Europa, og forsinket virkning av tidligere hevinger.",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+   "date": "2026-12-28",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "summary_en": "Members judged that the economy has recovered moderately with some weakness, partly from the Middle East situation, and that underlying CPI inflation is generally consistent with the 2 per cent target while financial conditions remain accommodative. The weak yen weighed heavily in the case for the hike to 1.5 per cent: one opinion held that the growing pass-through of the exchange rate to prices made holding off a considerable risk. Two opinions argued for waiting, for improvement in consumption and for the effects of past hikes and of recent uncertainty, including AI investment and falling equity prices. On guidance, members favoured further hikes, decided meeting by meeting from January without preconceptions on timing and pace; one opinion noted that a shift in momentum could call for nimble responses, including a cut. Members also flagged the effect of next spring's consumption tax cut on inflation expectations.",
+   "summary_no": "Medlemmene vurderte at økonomien har tatt seg moderat opp, med noe svakhet delvis som følge av situasjonen i Midtøsten, og at den underliggende prisveksten er om lag i tråd med målet på 2 prosent mens de finansielle forholdene fortsatt er ekspansive. Den svake yenen veide tungt i begrunnelsen for hevingen til 1,5 prosent: ett innspill pekte på at valutakursens økende gjennomslag i prisene gjorde det til en betydelig risiko å vente. To innspill argumenterte for å vente på bedring i forbruket og på virkningene av tidligere hevinger og av den økte usikkerheten, blant annet om AI-investeringer og fallende aksjekurser. Om veien videre gikk medlemmene inn for videre hevinger, avgjort fra møte til møte fra januar uten forhåndsoppfatninger om tidspunkt og tempo; ett innspill pekte på at et omslag i oppgangen kan kreve raske tiltak, også en senkning. Medlemmene pekte også på hvordan neste vårs kutt i forbruksavgiften kan påvirke inflasjonsforventningene.",
    "quotes": [
-    "The Bank should decide on the next policy interest rate hike when it is possible without becoming overly cautious.",
-    "it is appropriate for the Bank to maintain the current policy interest rate at this MPM."
+    "holding off on raising the policy interest rate at this MPM entails considerable risk.",
+    "make decisions at each meeting without any preconceptions regarding the timing and pace of raising the policy interest rate"
    ]
   },
   {
