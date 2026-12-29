@@ -1,0 +1,15 @@
+# Hovedtrekk, tirsdag 29. desember 2026
+
+**De amerikanske luftangrepene på Cuba dempet risikoviljen på Wall Street, men at Cuba ikke har svart militært, har løftet asiatiske aksjer i morgentimene. Svake auksjoner av amerikanske statsobligasjoner, mer enn selve angrepene, påvirket rentene.**
+
+**Aksjer.** S&P 500 falt 0,16 prosent og Nasdaq 0,38 prosent; cruiseselskapene falt 2 til 3 prosent, mens selskaper innen sjeldne jordarter steg markert som følge av ventede kinesiske eksportrestriksjoner ([AP](https://www.kcra.com/article/stocks-us-cuba-strike/74801357); [Reuters](https://www.freemalaysiatoday.com/category/highlight/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite)). SOX steg 0,84 prosent. STOXX Europe 600 steg 0,68 prosent og Oslo Børs 0,59 prosent, trukket opp av energi ([E24](https://e24.no/boers-og-finans/i/oM6O2m/oppgang-paa-oslo-boers-boersmygg-bykser-etter-opproer)). I morges er KOSPI opp 1,41 prosent og Nikkei 0,91 prosent.
+
+**Statsrenter.** Den amerikanske tiårs- og femårsrenten steg om lag ett basispunkt til 5,04 og 4,87 prosent, og tiårsrenten er 5,06 prosent i Asia ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears)). Den tyske tiårsrenten steg fire basispunkter til 3,36 prosent og den norske tiårsrenten (løpende) ett basispunkt til 4,35 prosent. Markedsprisingen tilsier at Fed hever med om lag 28 basispunkter 27. januar.
+
+**Valuta.** Dollarindeksen steg 0,25 prosent mandag og er 106,43; EUR/USD er 1,0669 og USD/JPY 162,67, etter den svakeste yenen siden juli ([Reuters](https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html)). Kronen styrket seg klart: EUR/NOK er 0,47 prosent lavere på 10,594 og USD/NOK 0,29 prosent lavere på 9,933, med I-44 på 110,93; ingen kilde forklarer bevegelsen.
+
+**Energi.** Brent for levering i februar falt 0,7 prosent til 90,15 dollar ([Reuters](https://live.euronext.com/en/financial-news/world-stocks-under-pressure-dollar-gains-after-us-strike-cuba)); marskontrakten er 88,96 dollar etter at ytterligere to tankskip ble truffet i Hormuzstredet. TTF-gassen steg 4,55 prosent til 66,75 euro.
+
+**Drivkrefter.** Trump sa at angrepene ødela et drone- og missilanlegg i Havanna, og truet med nye tiltak dersom Cuba avviser samtaler ([FT](https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10)). Auksjonene av to- og femårige obligasjoner fikk lavere dekningsgrad enn i november, slik at staten måtte betale høyere rente for å få solgt gjelden ([US Treasury](https://www.treasurydirect.gov/auctions/announcements-data-results/)). Brikkerestriksjonene trer i kraft fredag, og referatet fra Fed kommer onsdag.
+
+**Norge.** Forskjellen i styringsrente mot euroområdet er 1,75 prosentenheter, tolvmånedersdifferansen i statsrenter om lag 1,65 og tiårsdifferansen om lag 1,0 prosentenhet. Kjersti Haugland i DNB Carnegie venter en heving i mars og ingen kutt før 2028, og Kjetil Olsen i Nordea venter en heving i 2027 ([TV 2](https://www.tv2.no/nyheter/tror-du-vil-fa-darligere-rad/19534595/)). Varehandelen for november kommer kl. 08.00.
