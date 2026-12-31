@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "items": [
   {
    "bank": "Federal Reserve",
@@ -17,14 +17,14 @@
   {
    "bank": "Federal Reserve",
    "kind": "minutes",
-   "title": "Minutes of the Federal Open Market Committee, October 27–28, 2026",
-   "date": "2026-11-18",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-   "summary_en": "The minutes of the 27–28 October meeting record a 10–2 decision to keep the federal funds target range at 3.75–4.00 per cent; Lisa Cook and Beth Hammack dissented in favour of a 25 basis point increase. Most participants supported a pause to learn more about AI-related investment demand, financing conditions, the effects of the September increase and geopolitical developments, and a few called it a close call. Almost all participants judged that further increases in the target range would likely be appropriate under their baseline outlooks, and a couple said a move of more than 25 basis points could be considered at the next meeting if inflation data were unfavourable. The vast majority saw upside risks to inflation from energy prices, supply constraints and AI-related demand, while risks to the labour market were seen as broadly balanced; participants also flagged AI-related debt, hedge fund leverage and cyber risk.",
-   "summary_no": "Referatet fra møtet 27.–28. oktober viser at målintervallet for styringsrenten ble holdt uendret på 3,75–4,00 prosent med 10 mot 2 stemmer; Lisa Cook og Beth Hammack ville heve med 25 basispunkter. De fleste deltakerne støttet en pause for å få mer informasjon om KI-relatert investeringsetterspørsel, finansieringsforholdene, virkningen av hevingen i september og geopolitiske forhold, og noen få mente beslutningen var vanskelig. Nesten alle deltakerne mente at ytterligere hevinger trolig vil være riktig gitt deres hovedscenario, og et par deltakere sa at en heving på mer enn 25 basispunkter kunne vurderes på neste møte dersom prisveksttallene blir ugunstige. Det store flertallet så risiko for høyere prisvekst som følge av energipriser, kapasitetsskranker og KI-relatert etterspørsel, mens risikoen for arbeidsmarkedet ble vurdert som balansert; deltakerne pekte også på KI-relatert gjeld, giring i hedgefond og digital risiko.",
+   "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+   "date": "2026-12-30",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+   "summary_en": "The minutes of the 8–9 December meeting record a unanimous 12–0 decision to raise the federal funds target range by 25 basis points to 4.00–4.25 per cent; a couple of participants saw some merit in an increase of 50 basis points. Most participants judged that progress on lowering inflation towards 2 per cent had stalled, with total PCE inflation at 3.8 per cent and core at 3.3 per cent in October, and many saw price pressures broadening. Almost all participants judged that further increases would likely be appropriate under their baseline outlooks, and a couple said increases larger than 25 basis points could become appropriate if inflation did not show clear progress. Upside risks to inflation were seen in tariffs, energy, data-centre demand and wages; downside risks to activity in a reassessment of AI-related investment and valuations, financial volatility and cyber incidents.",
+   "summary_no": "Referatet fra møtet 8.–9. desember viser at målintervallet for styringsrenten ble hevet med 25 basispunkter til 4,00–4,25 prosent med 12 mot 0 stemmer; et par deltakere så argumenter for en heving på 50 basispunkter. De fleste deltakerne mente at fremgangen mot 2 prosent prisvekst hadde stoppet opp, med en PCE-prisvekst på 3,8 prosent og en kjerneprisvekst på 3,3 prosent i oktober, og mange så at prispresset ble bredere. Nesten alle deltakerne mente at ytterligere hevinger trolig vil være riktig gitt deres hovedscenario, og et par mente at hevinger på mer enn 25 basispunkter kan bli aktuelt dersom prisveksten ikke viser klar bedring. Risikoen for høyere prisvekst ble knyttet til toll, energi, etterspørsel fra datasentre og lønninger; risikoen for lavere aktivitet til en ny vurdering av KI-investeringer og verdsettinger, uro i finansmarkedene og digitale angrep.",
    "quotes": [
-    "The Committee will deliver price stability.",
-    "an increase of more than 25 basis points could warrant consideration at the next meeting"
+    "further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks",
+    "A couple of participants judged that increases in the target range larger than 25 basis points could become appropriate"
    ]
   },
   {
