@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-31T05:10:58Z",
+ "updated": "2027-01-01T05:10:17Z",
  "events": [
+  {
+   "id": "HG=F:2026-12-31",
+   "time": "2027-01-01T05:05:00Z",
+   "severity": "high",
+   "kind": "commodity",
+   "origin": "data",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/HG%3DF",
+   "text_en": "Copper rose 10.1 per cent to 5.981 on 31 December 2026 (live print, session not closed).",
+   "text_no": "Kobber steg 10,1 prosent til 5,981 2026-12-31 (løpende kurs, handelen ikke avsluttet).",
+   "value": {
+    "symbol": "HG=F",
+    "last": 5.9815,
+    "d1": 10.106,
+    "unit": "%"
+   }
+  },
   {
    "id": "USDNOK=X:2026-12-18",
    "time": "2026-12-18T05:05:00Z",
@@ -321,23 +338,6 @@
     "symbol": "^SOX",
     "last": 9362.48,
     "d1": -6.397,
-    "unit": "%"
-   }
-  },
-  {
-   "id": "^N225:2026-12-04",
-   "time": "2026-12-05T05:06:00Z",
-   "severity": "medium",
-   "kind": "equity",
-   "origin": "data",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/%5EN225",
-   "text_en": "The Nikkei 225 fell 2.7 per cent to 59,945 on 4 December 2026 (live print, session not closed).",
-   "text_no": "Nikkei 225 falt 2,7 prosent til 59 945 2026-12-04 (løpende kurs, handelen ikke avsluttet).",
-   "value": {
-    "symbol": "^N225",
-    "last": 59944.73,
-    "d1": -2.703,
     "unit": "%"
    }
   }
